@@ -1,0 +1,35 @@
+# SwiftPM 构建缓存
+.build/
+.swiftpm/
+Package.resolved
+
+# 打包产物、验收截图、备份和探针（scripts/build_app.sh 和 --snapshot 会写到这里）
+dist/
+
+# 本地开发资料与工具配置
+/NOTES.md
+.ai-runs/
+[Cc][Ll][Aa][Uu][Dd][Ee].[Mm][Dd]
+[Aa][Gg][Ee][Nn][Tt].[Mm][Dd]
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+[Gg][Ee][Mm][Ii][Nn][Ii].[Mm][Dd]
+.claude/
+.codex/
+.cursor/
+.agents/
+.agent/
+.gemini/
+.cursorrules
+.github/copilot-instructions.md
+
+# 系统与编辑器
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+xcuserdata/
+
+# 本地密钥与环境（本项目没有，防御性排除）
+.env
+.env.*

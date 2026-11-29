@@ -1,0 +1,859 @@
+[
+  {
+    "id": "einstein",
+    "nameZh": "阿尔伯特·爱因斯坦", "nameEn": "Albert Einstein",
+    "years": "1879 – 1955", "roleZh": "物理学家", "roleEn": "Physicist",
+    "zh": "人生就像骑自行车，要保持平衡，就得不断前行。",
+    "en": "Life is like riding a bicycle. To keep your balance you must keep moving.",
+    "sourceZh": "致儿子爱德华的信，1930", "sourceEn": "Letter to his son Eduard, 1930",
+    "wiki": "Albert Einstein"
+  },
+  {
+    "id": "xunzi",
+    "nameZh": "荀子", "nameEn": "Xunzi",
+    "years": "c. 310 – 235 BC", "roleZh": "思想家", "roleEn": "Philosopher",
+    "zh": "不积跬步，无以至千里；不积小流，无以成江海。",
+    "en": "Without accumulating small steps, one cannot travel a thousand miles; without gathering small streams, there can be no rivers or seas.",
+    "sourceZh": "《荀子·劝学》", "sourceEn": "Xunzi, \"An Exhortation to Learning\"",
+    "wiki": "Xunzi (philosopher)"
+  },
+  {
+    "id": "luxun",
+    "nameZh": "鲁迅", "nameEn": "Lu Xun",
+    "years": "1881 – 1936", "roleZh": "作家", "roleEn": "Writer",
+    "zh": "其实地上本没有路，走的人多了，也便成了路。",
+    "en": "The earth had no roads to begin with; when many people walk the same way, a road is made.",
+    "sourceZh": "《故乡》，1921", "sourceEn": "\"My Old Home\", 1921",
+    "wiki": "Lu Xun"
+  },
+  {
+    "id": "huang",
+    "nameZh": "黄仁勋", "nameEn": "Jensen Huang",
+    "years": "b. 1963", "roleZh": "英伟达创始人", "roleEn": "Founder of Nvidia",
+    "zh": "伟大来自品格，而品格不是聪明人炼成的，是吃过苦的人炼成的。",
+    "en": "Greatness comes from character. And character isn't formed out of smart people, it's formed out of people who suffered.",
+    "sourceZh": "斯坦福大学演讲，2024", "sourceEn": "Talk at Stanford University, 2024",
+    "wiki": "Jensen Huang"
+  },
+  {
+    "id": "jobs",
+    "nameZh": "史蒂夫·乔布斯", "nameEn": "Steve Jobs",
+    "years": "1955 – 2011", "roleZh": "苹果公司联合创始人", "roleEn": "Co-founder of Apple",
+    "zh": "你的时间有限，不要浪费在过别人的生活上。",
+    "en": "Your time is limited, so don't waste it living someone else's life.",
+    "sourceZh": "斯坦福大学毕业典礼演讲，2005", "sourceEn": "Stanford Commencement Address, 2005",
+    "wiki": "Steve Jobs"
+  },
+  {
+    "id": "zhugeliang",
+    "nameZh": "诸葛亮", "nameEn": "Zhuge Liang",
+    "years": "181 – 234", "roleZh": "政治家、军事家", "roleEn": "Statesman & Strategist",
+    "zh": "非淡泊无以明志，非宁静无以致远。",
+    "en": "Without detachment there is no clarity of purpose; without stillness there is no reaching far.",
+    "sourceZh": "《诫子书》", "sourceEn": "Admonition to His Son",
+    "wiki": "Zhuge Liang"
+  },
+  {
+    "id": "churchill",
+    "nameZh": "温斯顿·丘吉尔", "nameEn": "Winston Churchill",
+    "years": "1874 – 1965", "roleZh": "政治家", "roleEn": "Statesman",
+    "zh": "决不屈服，决不屈服。决不，决不，决不，决不——无论事大事小、轻重巨细——决不屈服，除非是向荣誉与良知让步。",
+    "en": "Never give in. Never give in. Never, never, never, never—in nothing, great or small, large or petty—never give in, except to convictions of honour and good sense.",
+    "sourceZh": "哈罗公学演讲，1941", "sourceEn": "Speech at Harrow School, 1941",
+    "wiki": "Winston Churchill"
+  },
+  {
+    "id": "jobs2",
+    "nameZh": "史蒂夫·乔布斯", "nameEn": "Steve Jobs",
+    "years": "1955 – 2011", "roleZh": "苹果公司联合创始人", "roleEn": "Co-founder of Apple",
+    "zh": "求知若饥，虚心若愚。",
+    "en": "Stay hungry. Stay foolish.",
+    "sourceZh": "斯坦福大学毕业典礼演讲，2005（引自《全球概览》）", "sourceEn": "Stanford Commencement Address, 2005, quoting the Whole Earth Catalog",
+    "portrait": "jobs"
+  },
+  {
+    "id": "naval",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "追求财富，而不是金钱或地位。财富是你睡觉时也能为你赚钱的资产。",
+    "en": "Seek wealth, not money or status. Wealth is having assets that earn while you sleep.",
+    "sourceZh": "推文《如何不靠运气致富》，2018", "sourceEn": "\"How to Get Rich (without getting lucky)\", 2018",
+    "wiki": "Naval Ravikant",
+    "image": "Naval Ravikant in 2011 (cropped).jpg",
+    "trim": [0.0, 0.08, 0.44, 0.08]
+  },
+  {
+    "id": "confucius",
+    "nameZh": "孔子", "nameEn": "Confucius",
+    "years": "551 – 479 BC", "roleZh": "思想家", "roleEn": "Philosopher",
+    "zh": "三军可夺帅也，匹夫不可夺志也。",
+    "en": "An army may be robbed of its commander, but a common man cannot be robbed of his will.",
+    "sourceZh": "《论语·子罕》", "sourceEn": "The Analects, Book IX",
+    "wiki": "Confucius",
+    "image": "孔子燕居像.png"
+  },
+  {
+    "id": "simaqian",
+    "nameZh": "司马迁", "nameEn": "Sima Qian",
+    "years": "c. 145 – 86 BC", "roleZh": "史学家", "roleEn": "Historian",
+    "zh": "人固有一死，或重于泰山，或轻于鸿毛。",
+    "en": "Every man must die; some deaths are weightier than Mount Tai, others lighter than a goose feather.",
+    "sourceZh": "《报任安书》", "sourceEn": "Letter to Ren An",
+    "wiki": "Sima Qian"
+  },
+  {
+    "id": "mao",
+    "nameZh": "毛泽东", "nameEn": "Mao Zedong",
+    "years": "1893 – 1976", "roleZh": "中华人民共和国缔造者", "roleEn": "Founder of the People's Republic of China",
+    "zh": "世上无难事，只要肯登攀。",
+    "en": "Nothing in the world is difficult for one who dares to scale the heights.",
+    "sourceZh": "《水调歌头·重上井冈山》，1965", "sourceEn": "\"Reascending Jinggangshan\", 1965",
+    "wiki": "Mao Zedong"
+  },
+  {
+    "id": "feynman",
+    "nameZh": "理查德·费曼", "nameEn": "Richard Feynman",
+    "years": "1918 – 1988", "roleZh": "物理学家", "roleEn": "Physicist",
+    "zh": "我造不出来的东西，我就没有真正理解。",
+    "en": "What I cannot create, I do not understand.",
+    "sourceZh": "去世时黑板上的留言，1988", "sourceEn": "On his blackboard at the time of his death, 1988",
+    "wiki": "Richard Feynman"
+  },
+  {
+    "id": "curie",
+    "nameZh": "玛丽·居里", "nameEn": "Marie Curie",
+    "years": "1867 – 1934", "roleZh": "物理学家、化学家", "roleEn": "Physicist & Chemist",
+    "zh": "生活对谁都不容易。但那又怎样？我们必须有恒心，尤其要对自己有信心。",
+    "en": "Life is not easy for any of us. But what of that? We must have perseverance and above all confidence in ourselves.",
+    "sourceZh": "艾芙·居里《居里夫人传》，1937", "sourceEn": "Quoted in Ève Curie, \"Madame Curie\", 1937",
+    "wiki": "Marie Curie"
+  },
+  {
+    "id": "dufu",
+    "nameZh": "杜甫", "nameEn": "Du Fu",
+    "years": "712 – 770", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "会当凌绝顶，一览众山小。",
+    "en": "One day I shall climb to the very summit and see all other mountains small beneath me.",
+    "sourceZh": "《望岳》", "sourceEn": "\"Gazing at Mount Tai\"",
+    "wiki": "Du Fu",
+    "trim": [0.19, 0.0, 0.0, 0.0]
+  },
+  {
+    "id": "lincoln",
+    "nameZh": "亚伯拉罕·林肯", "nameEn": "Abraham Lincoln",
+    "years": "1809 – 1865", "roleZh": "美国第 16 任总统", "roleEn": "16th U.S. President",
+    "zh": "让我们坚信正义即力量，并怀着这份信念，敢于把我们所理解的职责履行到底。",
+    "en": "Let us have faith that right makes might, and in that faith, let us, to the end, dare to do our duty as we understand it.",
+    "sourceZh": "库珀联盟演讲，1860", "sourceEn": "Cooper Union Address, 1860",
+    "wiki": "Abraham Lincoln"
+  },
+  {
+    "id": "zuckerberg",
+    "nameZh": "马克·扎克伯格", "nameEn": "Mark Zuckerberg",
+    "years": "b. 1984", "roleZh": "Meta 创始人", "roleEn": "Founder of Meta",
+    "zh": "最大的风险，就是不冒任何风险。",
+    "en": "The biggest risk is not taking any risk.",
+    "sourceZh": "访谈，2011", "sourceEn": "Interview, 2011",
+    "wiki": "Mark Zuckerberg"
+  },
+  {
+    "id": "naval2",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "学会销售，学会创造。两样都会，你将势不可挡。",
+    "en": "Learn to sell. Learn to build. If you can do both, you will be unstoppable.",
+    "sourceZh": "推文《如何不靠运气致富》，2018", "sourceEn": "\"How to Get Rich (without getting lucky)\", 2018",
+    "portrait": "naval"
+  },
+  {
+    "id": "mandela",
+    "nameZh": "纳尔逊·曼德拉", "nameEn": "Nelson Mandela",
+    "years": "1918 – 2013", "roleZh": "南非首任民选总统", "roleEn": "First Democratically Elected President of South Africa",
+    "zh": "我懂得了，勇气不是没有恐惧，而是战胜恐惧。",
+    "en": "I learned that courage was not the absence of fear, but the triumph over it.",
+    "sourceZh": "《漫漫自由路》，1994", "sourceEn": "Long Walk to Freedom, 1994",
+    "wiki": "Nelson Mandela"
+  },
+  {
+    "id": "fanzhongyan",
+    "nameZh": "范仲淹", "nameEn": "Fan Zhongyan",
+    "years": "989 – 1052", "roleZh": "政治家、文学家", "roleEn": "Statesman & Writer",
+    "zh": "先天下之忧而忧，后天下之乐而乐。",
+    "en": "Be the first to worry about the world's troubles and the last to enjoy its pleasures.",
+    "sourceZh": "《岳阳楼记》，1046", "sourceEn": "\"Memorial to Yueyang Tower\", 1046",
+    "wiki": "Fan Zhongyan",
+    "trim": [0.19, 0.08, 0.0, 0.08]
+  },
+  {
+    "id": "laozi",
+    "nameZh": "老子", "nameEn": "Laozi",
+    "years": "c. 6th century BC", "roleZh": "思想家", "roleEn": "Philosopher",
+    "zh": "千里之行，始于足下。",
+    "en": "A journey of a thousand miles begins beneath one's feet.",
+    "sourceZh": "《道德经》第六十四章", "sourceEn": "Tao Te Ching, Chapter 64",
+    "wiki": "Laozi",
+    "image": "Zhang Lu-Laozi Riding an Ox.jpg",
+    "trim": [0.29, 0.09, 0.105, 0.09]
+  },
+  {
+    "id": "brucelee",
+    "nameZh": "李小龙", "nameEn": "Bruce Lee",
+    "years": "1940 – 1973", "roleZh": "武术家、演员", "roleEn": "Martial Artist & Actor",
+    "zh": "清空你的思绪，无形无式，像水一样。像水一样吧，我的朋友。",
+    "en": "Empty your mind. Be formless, shapeless, like water. Be water, my friend.",
+    "sourceZh": "电视访谈，1971", "sourceEn": "Television interview, 1971",
+    "wiki": "Bruce Lee"
+  },
+  {
+    "id": "keller",
+    "nameZh": "海伦·凯勒", "nameEn": "Helen Keller",
+    "years": "1880 – 1968", "roleZh": "作家、社会活动家", "roleEn": "Author & Activist",
+    "zh": "人生要么是一场大胆的冒险，要么什么都不是。",
+    "en": "Life is either a daring adventure or nothing.",
+    "sourceZh": "《让我们怀有信念》，1940", "sourceEn": "\"Let Us Have Faith\", 1940",
+    "wiki": "Helen Keller"
+  },
+  {
+    "id": "luyou",
+    "nameZh": "陆游", "nameEn": "Lu You",
+    "years": "1125 – 1210", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "纸上得来终觉浅，绝知此事要躬行。",
+    "en": "What is learned from paper always feels shallow; to truly know a thing, you must do it yourself.",
+    "sourceZh": "《冬夜读书示子聿》", "sourceEn": "\"Reading on a Winter Night, Shown to My Son Yu\"",
+    "wiki": "Lu You"
+  },
+  {
+    "id": "inamori",
+    "nameZh": "稻盛和夫", "nameEn": "Kazuo Inamori",
+    "years": "1932 – 2022", "roleZh": "京瓷创始人", "roleEn": "Founder of Kyocera",
+    "zh": "人生·工作的结果＝思维方式×热情×能力。",
+    "en": "The result of life and work = attitude × effort × ability.",
+    "sourceZh": "《活法》，2004", "sourceEn": "A Compass to Fulfillment, 2004",
+    "wiki": "Kazuo Inamori"
+  },
+  {
+    "id": "musk2",
+    "nameZh": "埃隆·马斯克", "nameEn": "Elon Musk",
+    "years": "b. 1971", "roleZh": "特斯拉与 SpaceX 首席执行官", "roleEn": "CEO of Tesla and SpaceX",
+    "zh": "在这里，失败是一个选项。如果没有东西失败，说明你的创新还不够。",
+    "en": "Failure is an option here. If things are not failing, you are not innovating enough.",
+    "sourceZh": "《快公司》访谈，2005", "sourceEn": "Fast Company interview, 2005",
+    "portrait": "musk"
+  },
+  {
+    "id": "naval3",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "玩重复的游戏。人生所有的回报，无论财富、关系还是知识，都来自复利。",
+    "en": "Play iterated games. All the returns in life, whether in wealth, relationships, or knowledge, come from compound interest.",
+    "sourceZh": "推文《如何不靠运气致富》，2018", "sourceEn": "\"How to Get Rich (without getting lucky)\", 2018",
+    "portrait": "naval"
+  },
+  {
+    "id": "troosevelt",
+    "nameZh": "西奥多·罗斯福", "nameEn": "Theodore Roosevelt",
+    "years": "1858 – 1919", "roleZh": "美国第 26 任总统", "roleEn": "26th U.S. President",
+    "zh": "荣耀不属于批评者……而属于真正站在竞技场上的人，他的脸上沾满尘土、汗水与鲜血。",
+    "en": "It is not the critic who counts… The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood.",
+    "sourceZh": "《共和国的公民》演讲，1910", "sourceEn": "\"Citizenship in a Republic\", 1910",
+    "wiki": "Theodore Roosevelt"
+  },
+  {
+    "id": "zhuangzi",
+    "nameZh": "庄子", "nameEn": "Zhuangzi",
+    "years": "c. 369 – 286 BC", "roleZh": "思想家", "roleEn": "Philosopher",
+    "zh": "鹏之徙于南冥也，水击三千里，抟扶摇而上者九万里。",
+    "en": "When the Peng journeys to the southern sea, it strikes the water for three thousand miles and rises on the whirlwind ninety thousand miles high.",
+    "sourceZh": "《庄子·逍遥游》", "sourceEn": "Zhuangzi, \"Free and Easy Wandering\"",
+    "wiki": "Zhuang Zhou"
+  },
+  {
+    "id": "libai",
+    "nameZh": "李白", "nameEn": "Li Bai",
+    "years": "701 – 762", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "长风破浪会有时，直挂云帆济沧海。",
+    "en": "A day will come to ride the wind and cleave the waves; I shall hoist my cloud-white sail and cross the boundless sea.",
+    "sourceZh": "《行路难·其一》", "sourceEn": "\"Hard Is the Road\", No. 1",
+    "wiki": "Li Bai"
+  },
+  {
+    "id": "turing",
+    "nameZh": "艾伦·图灵", "nameEn": "Alan Turing",
+    "years": "1912 – 1954", "roleZh": "数学家，计算机科学之父", "roleEn": "Mathematician, Father of Computer Science",
+    "zh": "我们只能看到前方不远的地方，但已经能看到那里有许多事要做。",
+    "en": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+    "sourceZh": "《计算机器与智能》，1950", "sourceEn": "\"Computing Machinery and Intelligence\", 1950",
+    "wiki": "Alan Turing"
+  },
+  {
+    "id": "jfk",
+    "nameZh": "约翰·肯尼迪", "nameEn": "John F. Kennedy",
+    "years": "1917 – 1963", "roleZh": "美国第 35 任总统", "roleEn": "35th U.S. President",
+    "zh": "我们选择在这个十年登上月球并完成其他事业，不是因为它们容易，而是因为它们困难。",
+    "en": "We choose to go to the Moon in this decade and do the other things, not because they are easy, but because they are hard.",
+    "sourceZh": "莱斯大学演讲，1962", "sourceEn": "Address at Rice University, 1962",
+    "wiki": "John F. Kennedy"
+  },
+  {
+    "id": "wentianxiang",
+    "nameZh": "文天祥", "nameEn": "Wen Tianxiang",
+    "years": "1236 – 1283", "roleZh": "政治家、诗人", "roleEn": "Statesman & Poet",
+    "zh": "人生自古谁无死，留取丹心照汗青。",
+    "en": "Since ancient times, who has escaped death? Let me leave a loyal heart to shine in the pages of history.",
+    "sourceZh": "《过零丁洋》", "sourceEn": "\"Crossing the Lonely Sea\"",
+    "wiki": "Wen Tianxiang",
+    "trim": [0.31, 0.16, 0.07, 0.14]
+  },
+  {
+    "id": "fdr",
+    "nameZh": "富兰克林·罗斯福", "nameEn": "Franklin D. Roosevelt",
+    "years": "1882 – 1945", "roleZh": "美国第 32 任总统", "roleEn": "32nd U.S. President",
+    "zh": "我们唯一值得恐惧的，就是恐惧本身。",
+    "en": "The only thing we have to fear is fear itself.",
+    "sourceZh": "首次就职演说，1933", "sourceEn": "First Inaugural Address, 1933",
+    "wiki": "Franklin D. Roosevelt",
+    "image": "Franklin D. Roosevelt - NARA - 196715 (cropped).jpg"
+  },
+  {
+    "id": "dalio",
+    "nameZh": "瑞·达利欧", "nameEn": "Ray Dalio",
+    "years": "b. 1949", "roleZh": "桥水基金创始人", "roleEn": "Founder of Bridgewater Associates",
+    "zh": "痛苦＋反思＝进步。",
+    "en": "Pain + Reflection = Progress.",
+    "sourceZh": "《原则》，2017", "sourceEn": "Principles, 2017",
+    "wiki": "Ray Dalio"
+  },
+  {
+    "id": "naval4",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "代码和媒体是无需许可的杠杆。",
+    "en": "Code and media are permissionless leverage.",
+    "sourceZh": "推文《如何不靠运气致富》，2018", "sourceEn": "\"How to Get Rich (without getting lucky)\", 2018",
+    "portrait": "naval"
+  },
+  {
+    "id": "gandhi",
+    "nameZh": "圣雄甘地", "nameEn": "Mahatma Gandhi",
+    "years": "1869 – 1948", "roleZh": "印度独立运动领袖", "roleEn": "Leader of Indian Independence",
+    "zh": "力量并非来自体魄，而是来自不屈不挠的意志。",
+    "en": "Strength does not come from physical capacity. It comes from an indomitable will.",
+    "sourceZh": "《青年印度》，1920", "sourceEn": "Young India, 1920",
+    "wiki": "Mahatma Gandhi"
+  },
+  {
+    "id": "liqingzhao",
+    "nameZh": "李清照", "nameEn": "Li Qingzhao",
+    "years": "1084 – c. 1155", "roleZh": "词人", "roleEn": "Poet",
+    "zh": "生当作人杰，死亦为鬼雄。",
+    "en": "In life, be a hero among men; in death, a hero among ghosts.",
+    "sourceZh": "《夏日绝句》", "sourceEn": "\"A Quatrain in Summer\"",
+    "wiki": "Li Qingzhao",
+    "trim": [0.36, 0.34, 0.34, 0.36]
+  },
+  {
+    "id": "zhouenlai",
+    "nameZh": "周恩来", "nameEn": "Zhou Enlai",
+    "years": "1898 – 1976", "roleZh": "中华人民共和国首任总理", "roleEn": "First Premier of the People's Republic of China",
+    "zh": "为中华之崛起而读书。",
+    "en": "Study for the rise of China.",
+    "sourceZh": "少年时代立志之言，约 1911", "sourceEn": "Spoken as a schoolboy, c. 1911",
+    "wiki": "Zhou Enlai"
+  },
+  {
+    "id": "sunzi",
+    "nameZh": "孙子", "nameEn": "Sun Tzu",
+    "years": "c. 544 – 496 BC", "roleZh": "军事家", "roleEn": "Military Strategist",
+    "zh": "知彼知己，百战不殆。",
+    "en": "Know the enemy and know yourself, and in a hundred battles you will never be in peril.",
+    "sourceZh": "《孙子兵法·谋攻》", "sourceEn": "The Art of War, Chapter 3",
+    "wiki": "Sun Tzu"
+  },
+  {
+    "id": "nietzsche",
+    "nameZh": "弗里德里希·尼采", "nameEn": "Friedrich Nietzsche",
+    "years": "1844 – 1900", "roleZh": "哲学家", "roleEn": "Philosopher",
+    "zh": "知道为何而活的人，几乎能忍受任何一种生活。",
+    "en": "He who has a why to live for can bear almost any how.",
+    "sourceZh": "《偶像的黄昏》，1889", "sourceEn": "Twilight of the Idols, 1889",
+    "wiki": "Friedrich Nietzsche"
+  },
+  {
+    "id": "leijun",
+    "nameZh": "雷军", "nameEn": "Lei Jun",
+    "years": "b. 1969", "roleZh": "小米创始人", "roleEn": "Founder of Xiaomi",
+    "zh": "永远相信美好的事情即将发生。",
+    "en": "Always believe that something wonderful is about to happen.",
+    "sourceZh": "小米公司愿景，公开演讲", "sourceEn": "Xiaomi's motto, public speeches",
+    "wiki": "Lei Jun"
+  },
+  {
+    "id": "mencius",
+    "nameZh": "孟子", "nameEn": "Mencius",
+    "years": "c. 372 – 289 BC", "roleZh": "思想家", "roleEn": "Philosopher",
+    "zh": "天将降大任于是人也，必先苦其心志，劳其筋骨，饿其体肤。",
+    "en": "When Heaven is about to place a great responsibility on someone, it first tries their resolve, wearies their sinews and bones, and starves their body.",
+    "sourceZh": "《孟子·告子下》", "sourceEn": "Mencius, Gaozi II",
+    "wiki": "Mencius",
+    "image": "至聖先賢半身像 冊-005-孟軻.jpg",
+    "trim": [0.33, 0.135, 0.11, 0.085]
+  },
+  {
+    "id": "hanyu",
+    "nameZh": "韩愈", "nameEn": "Han Yu",
+    "years": "768 – 824", "roleZh": "文学家", "roleEn": "Writer",
+    "zh": "业精于勤，荒于嬉；行成于思，毁于随。",
+    "en": "Mastery comes from diligence and is lost in idleness; conduct is formed by thought and ruined by drift.",
+    "sourceZh": "《进学解》", "sourceEn": "\"On Advancing in Learning\"",
+    "wiki": "Han Yu",
+    "trim": [0.33, 0.1, 0.11, 0.2]
+  },
+  {
+    "id": "naval5",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "做真实的自己，以此摆脱竞争。",
+    "en": "Escape competition through authenticity.",
+    "sourceZh": "推文《如何不靠运气致富》，2018", "sourceEn": "\"How to Get Rich (without getting lucky)\", 2018",
+    "portrait": "naval"
+  },
+  {
+    "id": "ford",
+    "nameZh": "亨利·福特", "nameEn": "Henry Ford",
+    "years": "1863 – 1947", "roleZh": "福特汽车创始人", "roleEn": "Founder of Ford Motor Company",
+    "zh": "失败只是一次重新开始的机会，而这一次会更明智。",
+    "en": "Failure is simply the opportunity to begin again, this time more intelligently.",
+    "sourceZh": "《我的生活与工作》，1922", "sourceEn": "My Life and Work, 1922",
+    "wiki": "Henry Ford"
+  },
+  {
+    "id": "zhuxi",
+    "nameZh": "朱熹", "nameEn": "Zhu Xi",
+    "years": "1130 – 1200", "roleZh": "理学家", "roleEn": "Philosopher",
+    "zh": "问渠那得清如许？为有源头活水来。",
+    "en": "How does the pond stay so clear? Because living water flows in from its source.",
+    "sourceZh": "《观书有感》", "sourceEn": "\"Reflections While Reading\"",
+    "wiki": "Zhu Xi"
+  },
+  {
+    "id": "aurelius",
+    "nameZh": "马可·奥勒留", "nameEn": "Marcus Aurelius",
+    "years": "121 – 180", "roleZh": "罗马皇帝、哲学家", "roleEn": "Roman Emperor & Philosopher",
+    "zh": "阻碍行动的，反而成全行动；挡在路上的，反而成了路。",
+    "en": "That which is a hindrance is made a furtherance to an act; and that which is an obstacle on the road helps us on this road.",
+    "sourceZh": "《沉思录》卷五", "sourceEn": "Meditations, Book V",
+    "wiki": "Marcus Aurelius",
+    "image": "Marcus Aurelius Glyptothek München (3x4 cropped).jpg"
+  },
+  {
+    "id": "hoffman",
+    "nameZh": "里德·霍夫曼", "nameEn": "Reid Hoffman",
+    "years": "b. 1967", "roleZh": "领英联合创始人", "roleEn": "Co-founder of LinkedIn",
+    "zh": "如果你不为产品的第一个版本感到难堪，那就说明你发布得太晚了。",
+    "en": "If you are not embarrassed by the first version of your product, you've launched too late.",
+    "sourceZh": "公开言论", "sourceEn": "Widely quoted remark",
+    "wiki": "Reid Hoffman"
+  },
+  {
+    "id": "seneca",
+    "nameZh": "塞涅卡", "nameEn": "Seneca",
+    "years": "c. 4 BC – AD 65", "roleZh": "哲学家", "roleEn": "Philosopher",
+    "zh": "不是因为事情难我们才不敢，而是因为我们不敢，事情才变得难。",
+    "en": "It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.",
+    "sourceZh": "《致鲁基里乌斯的道德书简》第 104 封", "sourceEn": "Moral Letters to Lucilius, Letter 104",
+    "wiki": "Seneca the Younger",
+    "image": "Rubens Seneca.jpg"
+  },
+  {
+    "id": "taoyuanming",
+    "nameZh": "陶渊明", "nameEn": "Tao Yuanming",
+    "years": "c. 365 – 427", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "盛年不重来，一日难再晨。及时当勉励，岁月不待人。",
+    "en": "The prime of life never returns; no day dawns twice. Strive while there is time, for the years wait for no one.",
+    "sourceZh": "《杂诗·其一》", "sourceEn": "Miscellaneous Poems, No. 1",
+    "wiki": "Tao Yuanming"
+  },
+  {
+    "id": "mlk",
+    "nameZh": "马丁·路德·金", "nameEn": "Martin Luther King Jr.",
+    "years": "1929 – 1968", "roleZh": "民权运动领袖", "roleEn": "Civil Rights Leader",
+    "zh": "衡量一个人的最终标准，不是看他在安逸顺遂时站在哪里，而是看他在挑战与争议中站在哪里。",
+    "en": "The ultimate measure of a man is not where he stands in moments of comfort and convenience, but where he stands at times of challenge and controversy.",
+    "sourceZh": "《爱的力量》，1963", "sourceEn": "Strength to Love, 1963",
+    "wiki": "Martin Luther King Jr."
+  },
+  {
+    "id": "wanganshi",
+    "nameZh": "王安石", "nameEn": "Wang Anshi",
+    "years": "1021 – 1086", "roleZh": "政治家、文学家", "roleEn": "Statesman & Writer",
+    "zh": "不畏浮云遮望眼，自缘身在最高层。",
+    "en": "I fear no drifting clouds that block my view, for I stand on the highest level.",
+    "sourceZh": "《登飞来峰》", "sourceEn": "\"Climbing Feilai Peak\"",
+    "wiki": "Wang Anshi"
+  },
+  {
+    "id": "naval6",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "如果你无法想象和某人共事一辈子，那就连一天也别和他共事。",
+    "en": "If you can't see yourself working with someone for life, don't work with them for a day.",
+    "sourceZh": "推文《如何不靠运气致富》，2018", "sourceEn": "\"How to Get Rich (without getting lucky)\", 2018",
+    "portrait": "naval"
+  },
+  {
+    "id": "sushi",
+    "nameZh": "苏轼", "nameEn": "Su Shi",
+    "years": "1037 – 1101", "roleZh": "文学家", "roleEn": "Poet & Essayist",
+    "zh": "古之立大事者，不惟有超世之才，亦必有坚忍不拔之志。",
+    "en": "Those who achieved great things in ancient times had not only talent beyond their age, but also an unshakable will.",
+    "sourceZh": "《晁错论》", "sourceEn": "\"On Chao Cuo\"",
+    "wiki": "Su Shi"
+  },
+  {
+    "id": "yuefei",
+    "nameZh": "岳飞", "nameEn": "Yue Fei",
+    "years": "1103 – 1142", "roleZh": "将领", "roleEn": "General",
+    "zh": "莫等闲，白了少年头，空悲切。",
+    "en": "Do not idle away your youth until your hair turns white, and grieve in vain.",
+    "sourceZh": "《满江红》", "sourceEn": "\"The River All Red\"",
+    "wiki": "Yue Fei"
+  },
+  {
+    "id": "davinci",
+    "nameZh": "列奥纳多·达·芬奇", "nameEn": "Leonardo da Vinci",
+    "years": "1452 – 1519", "roleZh": "艺术家、发明家", "roleEn": "Artist & Inventor",
+    "zh": "铁不用就会生锈，水不流就会变浊……心智不用，也会失去活力。",
+    "en": "Iron rusts from disuse; stagnant water loses its purity… even so does inaction sap the vigor of the mind.",
+    "sourceZh": "《达·芬奇笔记》", "sourceEn": "The Notebooks of Leonardo da Vinci",
+    "wiki": "Leonardo da Vinci"
+  },
+  {
+    "id": "liuyuxi",
+    "nameZh": "刘禹锡", "nameEn": "Liu Yuxi",
+    "years": "772 – 842", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "千淘万漉虽辛苦，吹尽狂沙始到金。",
+    "en": "A thousand washings and ten thousand siftings are hard toil, but only when the sand is blown away does the gold appear.",
+    "sourceZh": "《浪淘沙·其八》", "sourceEn": "\"Waves Washing the Sand\", No. 8",
+    "wiki": "Liu Yuxi",
+    "trim": [0.14, 0.28, 0.4, 0.3]
+  },
+  {
+    "id": "zhangjian",
+    "nameZh": "张謇", "nameEn": "Zhang Jian",
+    "years": "1853 – 1926", "roleZh": "实业家、教育家", "roleEn": "Industrialist & Educator",
+    "zh": "天之生人也，与草木无异。若遗留一二有用事业，与草木同生，即不与草木同腐。",
+    "en": "Heaven makes men no different from grass and trees. But leave behind one or two useful undertakings, and though you live as they do, you will not decay as they do.",
+    "sourceZh": "《张謇全集》", "sourceEn": "Collected Works of Zhang Jian",
+    "wiki": "Zhang Jian (businessman)"
+  },
+  {
+    "id": "zhengbanqiao",
+    "nameZh": "郑板桥", "nameEn": "Zheng Banqiao",
+    "years": "1693 – 1766", "roleZh": "书画家", "roleEn": "Painter & Calligrapher",
+    "zh": "千磨万击还坚劲，任尔东西南北风。",
+    "en": "Through a thousand grindings and ten thousand blows it stays firm, whatever wind may blow from east, west, south or north.",
+    "sourceZh": "《竹石》", "sourceEn": "\"Bamboo in the Rock\"",
+    "wiki": "Zheng Xie"
+  },
+  {
+    "id": "vangogh",
+    "nameZh": "文森特·梵高", "nameEn": "Vincent van Gogh",
+    "years": "1853 – 1890", "roleZh": "画家", "roleEn": "Painter",
+    "zh": "如果我们没有勇气去尝试任何事，生活还算什么呢？",
+    "en": "What would life be if we had no courage to attempt anything?",
+    "sourceZh": "致提奥的信，1881", "sourceEn": "Letter to Theo, 1881",
+    "wiki": "Vincent van Gogh"
+  },
+  {
+    "id": "wangbo",
+    "nameZh": "王勃", "nameEn": "Wang Bo",
+    "years": "c. 650 – 676", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "穷且益坚，不坠青云之志。",
+    "en": "Hardship should only make one firmer, never letting fall one's lofty aspirations.",
+    "sourceZh": "《滕王阁序》", "sourceEn": "\"Preface to the Pavilion of Prince Teng\"",
+    "wiki": "Wang Bo (poet)",
+    "trim": [0.15, 0.28, 0.38, 0.28]
+  },
+  {
+    "id": "naval7",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "欲望是你和自己签下的一份合约：在得到想要的东西之前，你都不会快乐。",
+    "en": "Desire is a contract that you make with yourself to be unhappy until you get what you want.",
+    "sourceZh": "《纳瓦尔宝典》，2020", "sourceEn": "The Almanack of Naval Ravikant, 2020",
+    "portrait": "naval"
+  },
+  {
+    "id": "edison",
+    "nameZh": "托马斯·爱迪生", "nameEn": "Thomas Edison",
+    "years": "1847 – 1931", "roleZh": "发明家", "roleEn": "Inventor",
+    "zh": "天才是百分之一的灵感，加上百分之九十九的汗水。",
+    "en": "Genius is one per cent inspiration, ninety-nine per cent perspiration.",
+    "sourceZh": "《哈珀斯月刊》，1932", "sourceEn": "Harper's Monthly, 1932",
+    "wiki": "Thomas Edison"
+  },
+  {
+    "id": "buffett",
+    "nameZh": "沃伦·巴菲特", "nameEn": "Warren Buffett",
+    "years": "b. 1930", "roleZh": "投资家", "roleEn": "Investor",
+    "zh": "我们只是设法在别人贪婪时恐惧，在别人恐惧时贪婪。",
+    "en": "We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.",
+    "sourceZh": "致伯克希尔股东的信，1986", "sourceEn": "Letter to Berkshire Hathaway Shareholders, 1986",
+    "wiki": "Warren Buffett"
+  },
+  {
+    "id": "wangyangming",
+    "nameZh": "王阳明", "nameEn": "Wang Yangming",
+    "years": "1472 – 1529", "roleZh": "思想家", "roleEn": "Philosopher",
+    "zh": "志不立，天下无可成之事。",
+    "en": "Without a firm resolve, nothing in the world can be accomplished.",
+    "sourceZh": "《教条示龙场诸生》", "sourceEn": "\"Instructions for the Students at Longchang\"",
+    "wiki": "Wang Yangming"
+  },
+  {
+    "id": "emerson",
+    "nameZh": "拉尔夫·沃尔多·爱默生", "nameEn": "Ralph Waldo Emerson",
+    "years": "1803 – 1882", "roleZh": "思想家、散文家", "roleEn": "Essayist & Philosopher",
+    "zh": "相信你自己：每一颗心都随这根铁弦而颤动。",
+    "en": "Trust thyself: every heart vibrates to that iron string.",
+    "sourceZh": "《论自助》，1841", "sourceEn": "\"Self-Reliance\", 1841",
+    "wiki": "Ralph Waldo Emerson"
+  },
+  {
+    "id": "dengxiaoping",
+    "nameZh": "邓小平", "nameEn": "Deng Xiaoping",
+    "years": "1904 – 1997", "roleZh": "改革开放总设计师", "roleEn": "Chief Architect of China's Reform and Opening-up",
+    "zh": "发展才是硬道理。",
+    "en": "Development is the absolute principle.",
+    "sourceZh": "南方谈话，1992", "sourceEn": "Southern Tour Talks, 1992",
+    "wiki": "Deng Xiaoping"
+  },
+  {
+    "id": "thoreau",
+    "nameZh": "亨利·戴维·梭罗", "nameEn": "Henry David Thoreau",
+    "years": "1817 – 1862", "roleZh": "作家", "roleEn": "Writer",
+    "zh": "一个人若自信地朝着梦想的方向前进……就会在寻常时刻遇上意想不到的成功。",
+    "en": "If one advances confidently in the direction of his dreams… he will meet with a success unexpected in common hours.",
+    "sourceZh": "《瓦尔登湖》，1854", "sourceEn": "Walden, 1854",
+    "wiki": "Henry David Thoreau"
+  },
+  {
+    "id": "nightingale",
+    "nameZh": "弗洛伦斯·南丁格尔", "nameEn": "Florence Nightingale",
+    "years": "1820 – 1910", "roleZh": "现代护理学奠基人", "roleEn": "Founder of Modern Nursing",
+    "zh": "我把成功归于一点：我从不找借口，也从不接受借口。",
+    "en": "I attribute my success to this: I never gave or took an excuse.",
+    "sourceZh": "书信，1861", "sourceEn": "Letter, 1861",
+    "wiki": "Florence Nightingale"
+  },
+  {
+    "id": "hawking",
+    "nameZh": "斯蒂芬·霍金", "nameEn": "Stephen Hawking",
+    "years": "1942 – 2018", "roleZh": "理论物理学家", "roleEn": "Theoretical Physicist",
+    "zh": "无论生活看起来多么艰难，总有你能做并且能做成的事。",
+    "en": "However difficult life may seem, there is always something you can do and succeed at.",
+    "sourceZh": "七十岁生日演讲，2012", "sourceEn": "70th Birthday Speech, 2012",
+    "wiki": "Stephen Hawking"
+  },
+  {
+    "id": "naval8",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "健康的身体、平静的心灵、充满爱的家。这些东西买不来，只能靠自己挣得。",
+    "en": "A fit body, a calm mind, a house full of love. These things cannot be bought — they must be earned.",
+    "sourceZh": "X（原 Twitter）上的帖子", "sourceEn": "Post on X (formerly Twitter)",
+    "portrait": "naval"
+  },
+  {
+    "id": "quyuan",
+    "nameZh": "屈原", "nameEn": "Qu Yuan",
+    "years": "c. 340 – 278 BC", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "路漫漫其修远兮，吾将上下而求索。",
+    "en": "Long, long is the road ahead; I shall search high and low.",
+    "sourceZh": "《离骚》", "sourceEn": "Li Sao",
+    "wiki": "Qu Yuan"
+  },
+  {
+    "id": "douglass",
+    "nameZh": "弗雷德里克·道格拉斯", "nameEn": "Frederick Douglass",
+    "years": "1818 – 1895", "roleZh": "废奴运动领袖", "roleEn": "Abolitionist",
+    "zh": "没有斗争，就没有进步。",
+    "en": "If there is no struggle, there is no progress.",
+    "sourceZh": "西印度解放纪念演讲，1857", "sourceEn": "West India Emancipation Speech, 1857",
+    "wiki": "Frederick Douglass"
+  },
+  {
+    "id": "gates",
+    "nameZh": "比尔·盖茨", "nameEn": "Bill Gates",
+    "years": "b. 1955", "roleZh": "微软联合创始人", "roleEn": "Co-founder of Microsoft",
+    "zh": "我们总是高估未来两年的变化，却低估未来十年的变化。",
+    "en": "We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten.",
+    "sourceZh": "《未来之路》，1996", "sourceEn": "The Road Ahead, 1996",
+    "wiki": "Bill Gates"
+  },
+  {
+    "id": "pasteur",
+    "nameZh": "路易·巴斯德", "nameEn": "Louis Pasteur",
+    "years": "1822 – 1895", "roleZh": "微生物学家", "roleEn": "Microbiologist",
+    "zh": "在观察的领域里，机遇只偏爱有准备的头脑。",
+    "en": "In the fields of observation, chance favors only the prepared mind.",
+    "sourceZh": "里尔大学演讲，1854", "sourceEn": "Lecture at the University of Lille, 1854",
+    "wiki": "Louis Pasteur"
+  },
+  {
+    "id": "newton",
+    "nameZh": "艾萨克·牛顿", "nameEn": "Isaac Newton",
+    "years": "1643 – 1727", "roleZh": "物理学家、数学家", "roleEn": "Physicist & Mathematician",
+    "zh": "如果说我看得更远，那是因为站在巨人的肩膀上。",
+    "en": "If I have seen further, it is by standing on the shoulders of giants.",
+    "sourceZh": "致罗伯特·胡克的信，1675", "sourceEn": "Letter to Robert Hooke, 1675",
+    "wiki": "Isaac Newton"
+  },
+  {
+    "id": "eroosevelt",
+    "nameZh": "埃莉诺·罗斯福", "nameEn": "Eleanor Roosevelt",
+    "years": "1884 – 1962", "roleZh": "外交家、人权活动家", "roleEn": "Diplomat & Human Rights Advocate",
+    "zh": "你必须去做那件你认为自己做不到的事。",
+    "en": "You must do the thing you think you cannot do.",
+    "sourceZh": "《在生活中学习》，1960", "sourceEn": "You Learn by Living, 1960",
+    "wiki": "Eleanor Roosevelt"
+  },
+  {
+    "id": "sunyatsen",
+    "nameZh": "孙中山", "nameEn": "Sun Yat-sen",
+    "years": "1866 – 1925", "roleZh": "革命家", "roleEn": "Revolutionary",
+    "zh": "吾心信其可行，则移山填海之难，终有成功之日。",
+    "en": "If my heart believes a thing can be done, then even a task as hard as moving mountains and filling seas will one day succeed.",
+    "sourceZh": "《建国方略·孙文学说》自序", "sourceEn": "Preface to \"The Doctrine of Sun Wen\"",
+    "wiki": "Sun Yat-sen"
+  },
+  {
+    "id": "goethe",
+    "nameZh": "约翰·沃尔夫冈·冯·歌德", "nameEn": "Johann Wolfgang von Goethe",
+    "years": "1749 – 1832", "roleZh": "诗人、作家", "roleEn": "Poet & Writer",
+    "zh": "光知道还不够，必须运用；光想做还不够，必须去做。",
+    "en": "Knowing is not enough; we must apply. Willing is not enough; we must do.",
+    "sourceZh": "《威廉·迈斯特的漫游时代》", "sourceEn": "Wilhelm Meister's Journeyman Years",
+    "wiki": "Johann Wolfgang von Goethe"
+  },
+  {
+    "id": "naval9",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "读你爱读的书，直到你爱上阅读。",
+    "en": "Read what you love until you love to read.",
+    "sourceZh": "X（原 Twitter）上的帖子", "sourceEn": "Post on X (formerly Twitter)",
+    "portrait": "naval"
+  },
+  {
+    "id": "renzhengfei",
+    "nameZh": "任正非", "nameEn": "Ren Zhengfei",
+    "years": "b. 1944", "roleZh": "华为创始人", "roleEn": "Founder of Huawei",
+    "zh": "烧不死的鸟是凤凰。",
+    "en": "The bird that survives the fire is a phoenix.",
+    "sourceZh": "华为内部讲话", "sourceEn": "Internal speeches at Huawei",
+    "wiki": "Ren Zhengfei"
+  },
+  {
+    "id": "tagore",
+    "nameZh": "罗宾德拉纳特·泰戈尔", "nameEn": "Rabindranath Tagore",
+    "years": "1861 – 1941", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "我不祈求免遭危难，只祈求能无畏地面对它。",
+    "en": "Let me not pray to be sheltered from dangers, but to be fearless in facing them.",
+    "sourceZh": "《采果集》，1916", "sourceEn": "Fruit-Gathering, 1916",
+    "wiki": "Rabindranath Tagore",
+    "image": "Rabindranath Tagore in 1909.jpg"
+  },
+  {
+    "id": "beethoven",
+    "nameZh": "路德维希·凡·贝多芬", "nameEn": "Ludwig van Beethoven",
+    "years": "1770 – 1827", "roleZh": "作曲家", "roleEn": "Composer",
+    "zh": "我要扼住命运的咽喉，它决不能使我完全屈服。",
+    "en": "I will seize fate by the throat; it shall certainly never wholly overcome me.",
+    "sourceZh": "致韦格勒的信，1801", "sourceEn": "Letter to F. G. Wegeler, 1801",
+    "wiki": "Ludwig van Beethoven"
+  },
+  {
+    "id": "bezos",
+    "nameZh": "杰夫·贝索斯", "nameEn": "Jeff Bezos",
+    "years": "b. 1964", "roleZh": "亚马逊创始人", "roleEn": "Founder of Amazon",
+    "zh": "归根结底，我们的选择造就了我们。",
+    "en": "In the end, we are our choices.",
+    "sourceZh": "普林斯顿大学毕业典礼演讲，2010", "sourceEn": "Princeton Commencement Address, 2010",
+    "wiki": "Jeff Bezos"
+  },
+  {
+    "id": "dickinson",
+    "nameZh": "艾米莉·狄金森", "nameEn": "Emily Dickinson",
+    "years": "1830 – 1886", "roleZh": "诗人", "roleEn": "Poet",
+    "zh": "希望是长着羽毛的东西，栖息在灵魂里。",
+    "en": "Hope is the thing with feathers that perches in the soul.",
+    "sourceZh": "诗作，约 1861", "sourceEn": "Poem, c. 1861",
+    "wiki": "Emily Dickinson",
+    "image": "Black-white photograph of Emily Dickinson2.png",
+    "trim": [0.05, 0.17, 0.27, 0.14]
+  },
+  {
+    "id": "anthony",
+    "nameZh": "苏珊·安东尼", "nameEn": "Susan B. Anthony",
+    "years": "1820 – 1906", "roleZh": "女性选举权运动领袖", "roleEn": "Suffragist",
+    "zh": "失败是不可能的。",
+    "en": "Failure is impossible.",
+    "sourceZh": "最后一次公开演讲，1906", "sourceEn": "Last public speech, 1906",
+    "wiki": "Susan B. Anthony"
+  },
+  {
+    "id": "yuanlongping",
+    "nameZh": "袁隆平", "nameEn": "Yuan Longping",
+    "years": "1930 – 2021", "roleZh": "农学家，杂交水稻之父", "roleEn": "Agronomist, Father of Hybrid Rice",
+    "zh": "人就像种子，要做一粒好种子。",
+    "en": "A person is like a seed; be a good seed.",
+    "sourceZh": "公开讲话", "sourceEn": "Public remarks",
+    "wiki": "Yuan Longping"
+  },
+  {
+    "id": "btwashington",
+    "nameZh": "布克·华盛顿", "nameEn": "Booker T. Washington",
+    "years": "1856 – 1915", "roleZh": "教育家", "roleEn": "Educator",
+    "zh": "衡量成功，与其看一个人达到的地位，不如看他克服过的障碍。",
+    "en": "Success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome.",
+    "sourceZh": "《超越奴役》，1901", "sourceEn": "Up from Slavery, 1901",
+    "wiki": "Booker T. Washington"
+  },
+  {
+    "id": "naval10",
+    "nameZh": "纳瓦尔·拉维坎特", "nameEn": "Naval Ravikant",
+    "years": "b. 1974", "roleZh": "天使投资人、AngelList 联合创始人", "roleEn": "Angel Investor, Co-founder of AngelList",
+    "zh": "用头脑赚钱，而不是用时间。",
+    "en": "Earn with your mind, not your time.",
+    "sourceZh": "X（原 Twitter）上的帖子", "sourceEn": "Post on X (formerly Twitter)",
+    "portrait": "naval"
+  },
+  {
+    "id": "munger",
+    "nameZh": "查理·芒格", "nameEn": "Charlie Munger",
+    "years": "1924 – 2023", "roleZh": "投资家", "roleEn": "Investor",
+    "zh": "每天努力让自己比早上醒来时聪明一点点。",
+    "en": "Spend each day trying to be a little wiser than you were when you woke up.",
+    "sourceZh": "《穷查理宝典》", "sourceEn": "Poor Charlie's Almanack",
+    "wiki": "Charlie Munger"
+  },
+  {
+    "id": "jackma",
+    "nameZh": "马云", "nameEn": "Jack Ma",
+    "years": "b. 1964", "roleZh": "阿里巴巴创始人", "roleEn": "Founder of Alibaba",
+    "zh": "今天很残酷，明天更残酷，后天很美好，但绝大部分人死在明天晚上。",
+    "en": "Today is cruel. Tomorrow is crueler. The day after tomorrow is beautiful, but most people die tomorrow night.",
+    "sourceZh": "公开演讲", "sourceEn": "Public speeches",
+    "wiki": "Jack Ma"
+  },
+  {
+    "id": "musk",
+    "nameZh": "埃隆·马斯克", "nameEn": "Elon Musk",
+    "years": "b. 1971", "roleZh": "特斯拉与 SpaceX 首席执行官", "roleEn": "CEO of Tesla and SpaceX",
+    "zh": "如果一件事足够重要，即使胜算不在你这边，你也要去做。",
+    "en": "When something is important enough, you do it even if the odds are not in your favor.",
+    "sourceZh": "《60 分钟》访谈，2014", "sourceEn": "\"60 Minutes\" interview, 2014",
+    "wiki": "Elon Musk"
+  }
+]

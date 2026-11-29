@@ -1,0 +1,623 @@
+[
+  {
+    "id": "einstein",
+    "file": "Albert_Einstein_Head_cleaned.jpg",
+    "author": "Oren Jack Turner",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+  },
+  {
+    "id": "xunzi",
+    "file": "Portrait_of_Xun_Zi.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Xun_Zi.jpg"
+  },
+  {
+    "id": "luxun",
+    "file": "LuXun1930.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:LuXun1930.jpg"
+  },
+  {
+    "id": "huang",
+    "file": "Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+    "author": "Anderseidesvik",
+    "license": "CC BY-SA 4.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg"
+  },
+  {
+    "id": "jobs",
+    "file": "Steve_Jobs_Headshot_2010_(cropped_6).jpg",
+    "author": "Matthew Yohe",
+    "license": "CC BY-SA 3.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_(cropped_6).jpg"
+  },
+  {
+    "id": "zhugeliang",
+    "file": "明人绘_《诸葛亮像》（南薰殿本）.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BA%BA%E7%BB%98_%E3%80%8A%E8%AF%B8%E8%91%9B%E4%BA%AE%E5%83%8F%E3%80%8B%EF%BC%88%E5%8D%97%E8%96%B0%E6%AE%BF%E6%9C%AC%EF%BC%89.jpg"
+  },
+  {
+    "id": "churchill",
+    "file": "Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+    "author": "未知",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg"
+  },
+  {
+    "id": "naval",
+    "file": "Naval Ravikant in 2011 (cropped).jpg",
+    "author": "kris krüg",
+    "license": "CC BY-SA 2.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Naval_Ravikant_in_2011_(cropped).jpg"
+  },
+  {
+    "id": "confucius",
+    "file": "孔子燕居像.png",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AD%94%E5%AD%90%E7%87%95%E5%B1%85%E5%83%8F.png"
+  },
+  {
+    "id": "simaqian",
+    "file": "Si_maqian.jpg",
+    "author": "未知",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Si_maqian.jpg"
+  },
+  {
+    "id": "mao",
+    "file": "Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg",
+    "author": "Chen Zhengqing (1917–1966)",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg"
+  },
+  {
+    "id": "feynman",
+    "file": "Richard_Feynman_Nobel.jpg",
+    "author": "The Nobel Foundation",
+    "license": "PD-Sweden",
+    "attribution": false,
+    "source": "https://en.wikipedia.org/wiki/File:Richard_Feynman_Nobel.jpg"
+  },
+  {
+    "id": "curie",
+    "file": "Marie_Curie_c._1920s.jpg",
+    "author": "Henri Manuel",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg"
+  },
+  {
+    "id": "dufu",
+    "file": "Dufu.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Dufu.jpg"
+  },
+  {
+    "id": "lincoln",
+    "file": "Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+    "author": "Alexander Gardner",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg"
+  },
+  {
+    "id": "zuckerberg",
+    "file": "P20260929DT-1655_(55561811540)_(cropped_2).jpg",
+    "author": "The White House",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:P20260929DT-1655_(55561811540)_(cropped_2).jpg"
+  },
+  {
+    "id": "mandela",
+    "file": "Nelson_Mandela_1994.jpg",
+    "author": "Kingkongphoto & www.celebrity-photos.com from Laurel",
+    "license": "CC BY-SA 2.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+  },
+  {
+    "id": "fanzhongyan",
+    "file": "Fan_Zhongyan_scth.jpg",
+    "author": "Wang Qi (王圻) and Wang Siyi (王思義) (Life time: Wang Qi died in 1612, Wang Siyi is his son and highly unlikely to have lived until 1926.)",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Fan_Zhongyan_scth.jpg"
+  },
+  {
+    "id": "laozi",
+    "file": "Zhang Lu-Laozi Riding an Ox.jpg",
+    "author": "Zhang Lu",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox.jpg"
+  },
+  {
+    "id": "brucelee",
+    "file": "Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg",
+    "author": "National General Pictures (original photo); uploaded by User:999real, cropped by User:Wabbuh",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg"
+  },
+  {
+    "id": "keller",
+    "file": "Helen_Keller_(circa_1904).jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Helen_Keller_(circa_1904).jpg"
+  },
+  {
+    "id": "luyou",
+    "file": "陸游_肖像.jpg",
+    "author": "UnknownUnknown ,清人 繪",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%99%B8%E6%B8%B8_%E8%82%96%E5%83%8F.jpg"
+  },
+  {
+    "id": "inamori",
+    "file": "Kazuo_Inamori_2011_Heritage_Day_HD2011-71.JPG",
+    "author": "Conrad Erb",
+    "license": "CC BY-SA 3.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Kazuo_Inamori_2011_Heritage_Day_HD2011-71.JPG"
+  },
+  {
+    "id": "troosevelt",
+    "file": "Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(3).jpg",
+    "author": "Adam Cuerden",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(3).jpg"
+  },
+  {
+    "id": "zhuangzi",
+    "file": "玄門十子圖_莊子.jpg",
+    "author": "Hua Zili (華祖立)",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%84%E9%96%80%E5%8D%81%E5%AD%90%E5%9C%96_%E8%8E%8A%E5%AD%90.jpg"
+  },
+  {
+    "id": "libai",
+    "file": "LiBai.jpg",
+    "author": "Liang Kai",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:LiBai.jpg"
+  },
+  {
+    "id": "turing",
+    "file": "Alan_turing_header.jpg",
+    "author": "Elliott & Fry",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg"
+  },
+  {
+    "id": "jfk",
+    "file": "John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+    "author": "Cecil W. Stoughton",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg"
+  },
+  {
+    "id": "wentianxiang",
+    "file": "文天祥-吳郡名賢圖傳贊.jpg",
+    "author": "顧沅",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E5%A4%A9%E7%A5%A5-%E5%90%B3%E9%83%A1%E5%90%8D%E8%B3%A2%E5%9C%96%E5%82%B3%E8%B4%8A.jpg"
+  },
+  {
+    "id": "fdr",
+    "file": "Franklin D. Roosevelt - NARA - 196715 (cropped).jpg",
+    "author": "Unknown authorUnknown author or not provided",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_-_NARA_-_196715_(cropped).jpg"
+  },
+  {
+    "id": "dalio",
+    "file": "Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg",
+    "author": "Web Summit",
+    "license": "CC BY 2.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg"
+  },
+  {
+    "id": "gandhi",
+    "file": "Mahatma-Gandhi,_studio,_1931.jpg",
+    "author": "Elliott & Fry",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
+  },
+  {
+    "id": "liqingzhao",
+    "file": "李清照塑像.jpg",
+    "author": "Vitsuha",
+    "license": "CC0",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%8E%E6%B8%85%E7%85%A7%E5%A1%91%E5%83%8F.jpg"
+  },
+  {
+    "id": "zhouenlai",
+    "file": "Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People's_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg",
+    "author": "President (1969-1974 : Nixon). White House Photo Office. 1969-1974; General Services Administration. National Archives and Records Service. Office of Presidential Libraries. Office of Presidential Papers. 1/20/1969-ca. 12/1974",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People%27s_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg"
+  },
+  {
+    "id": "sunzi",
+    "file": "吴司马孙武.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg"
+  },
+  {
+    "id": "nietzsche",
+    "file": "Nietzsche187a.jpg",
+    "author": "Friedrich Hermann Hartmann",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg"
+  },
+  {
+    "id": "leijun",
+    "file": "PM_Sanchez_with_Lei_Jun_(2026)_(cropped_2).jpg",
+    "author": "Pool Moncloa/Borja Puig de la Bellacasa",
+    "license": "Attribution",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:PM_Sanchez_with_Lei_Jun_(2026)_(cropped_2).jpg"
+  },
+  {
+    "id": "mencius",
+    "file": "至聖先賢半身像 冊-005-孟軻.jpg",
+    "author": "AnonymousUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%87%B3%E8%81%96%E5%85%88%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A-005-%E5%AD%9F%E8%BB%BB.jpg"
+  },
+  {
+    "id": "hanyu",
+    "file": "至聖先賢半身像_冊-110-韓愈.jpg",
+    "author": "AnonymousUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%87%B3%E8%81%96%E5%85%88%E8%B3%A2%E5%8D%8A%E8%BA%AB%E5%83%8F_%E5%86%8A-110-%E9%9F%93%E6%84%88.jpg"
+  },
+  {
+    "id": "ford",
+    "file": "Henry_ford_1919.jpg",
+    "author": "Fred Hartsook",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Henry_ford_1919.jpg"
+  },
+  {
+    "id": "zhuxi",
+    "file": "唯一可靠的朱熹画像.jpg",
+    "author": "向史公哲曰",
+    "license": "CC BY-SA 4.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%94%AF%E4%B8%80%E5%8F%AF%E9%9D%A0%E7%9A%84%E6%9C%B1%E7%86%B9%E7%94%BB%E5%83%8F.jpg"
+  },
+  {
+    "id": "aurelius",
+    "file": "Marcus Aurelius Glyptothek München (3x4 cropped).jpg",
+    "author": "未知",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Glyptothek_M%C3%BCnchen_(3x4_cropped).jpg"
+  },
+  {
+    "id": "hoffman",
+    "file": "2022_Reid_Hoffman_(cropped).jpg",
+    "author": "U.S. Secretary of Defense",
+    "license": "CC BY 2.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Reid_Hoffman_(cropped).jpg"
+  },
+  {
+    "id": "seneca",
+    "file": "Rubens Seneca.jpg",
+    "author": "Peter Paul Rubens",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rubens_Seneca.jpg"
+  },
+  {
+    "id": "taoyuanming",
+    "file": "Ch'en_Hung-shou_002.jpg",
+    "author": "Chen Hongshou",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%27en_Hung-shou_002.jpg"
+  },
+  {
+    "id": "mlk",
+    "file": "Martin_Luther_King,_Jr._and_Lyndon_Johnson_(cropped).jpg",
+    "author": "Yoichi Okamoto",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_(cropped).jpg"
+  },
+  {
+    "id": "wanganshi",
+    "file": "Wang_Anshi.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Wang_Anshi.jpg"
+  },
+  {
+    "id": "sushi",
+    "file": "Su_shi.jpg",
+    "author": "Zhao Mengfu",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Su_shi.jpg"
+  },
+  {
+    "id": "yuefei",
+    "file": "明人《岳飞像》轴.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BA%BA%E3%80%8A%E5%B2%B3%E9%A3%9E%E5%83%8F%E3%80%8B%E8%BD%B4.jpg"
+  },
+  {
+    "id": "davinci",
+    "file": "Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+    "author": "Attributed to Francesco Melzi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png"
+  },
+  {
+    "id": "liuyuxi",
+    "file": "刘禹锡像.JPG",
+    "author": "Gisling",
+    "license": "CC BY-SA 3.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%88%98%E7%A6%B9%E9%94%A1%E5%83%8F.JPG"
+  },
+  {
+    "id": "zhangjian",
+    "file": "Zhang_Jian.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Zhang_Jian.jpg"
+  },
+  {
+    "id": "zhengbanqiao",
+    "file": "Zheng_Xie.png",
+    "author": "葉衍蘭",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Zheng_Xie.png"
+  },
+  {
+    "id": "vangogh",
+    "file": "Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+    "author": "Vincent van Gogh",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg"
+  },
+  {
+    "id": "wangbo",
+    "file": "Wang_Bo_statue.jpg",
+    "author": "Marchrius~commonswiki",
+    "license": "CC BY-SA 3.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Wang_Bo_statue.jpg"
+  },
+  {
+    "id": "edison",
+    "file": "Thomas_Edison2.jpg",
+    "author": "Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg"
+  },
+  {
+    "id": "buffett",
+    "file": "Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+    "author": "USA International Trade Administration",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg"
+  },
+  {
+    "id": "wangyangming",
+    "file": "王守仁.jpg",
+    "author": "Shen Junhui (沈俊繪)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%AE%88%E4%BB%81.jpg"
+  },
+  {
+    "id": "emerson",
+    "file": "Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg",
+    "author": "Josiah Johnson Hawes",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg"
+  },
+  {
+    "id": "dengxiaoping",
+    "file": "Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg"
+  },
+  {
+    "id": "thoreau",
+    "file": "Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg",
+    "author": "Benjamin D. Maxham active 1848 - 1858",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg"
+  },
+  {
+    "id": "nightingale",
+    "file": "Florence_Nightingale_(H_Hering_NPG_x82368).jpg",
+    "author": "Henry Hering (1814-1893)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg"
+  },
+  {
+    "id": "hawking",
+    "file": "Stephen_Hawking.StarChild.jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg"
+  },
+  {
+    "id": "quyuan",
+    "file": "Qu_Yuan_Chen_Hongshou_2.jpg",
+    "author": "Chen Hongshou",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Qu_Yuan_Chen_Hongshou_2.jpg"
+  },
+  {
+    "id": "douglass",
+    "file": "Frederick_Douglass_(circa_1879)_(cropped).jpg",
+    "author": "George Kendall Warren",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg"
+  },
+  {
+    "id": "gates",
+    "file": "Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg",
+    "author": "Bogdan Hoyaux / European Union",
+    "license": "CC BY 4.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg"
+  },
+  {
+    "id": "pasteur",
+    "file": "Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg",
+    "author": "Paul Nadar",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg"
+  },
+  {
+    "id": "newton",
+    "file": "Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+    "author": "Godfrey Kneller",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg"
+  },
+  {
+    "id": "eroosevelt",
+    "file": "Eleanor_Roosevelt_at_the_United_Nations,_circa_1946-1947_(3x4_cropped).jpg",
+    "author": "FDR Presidential Library & Museum",
+    "license": "CC BY 2.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_at_the_United_Nations,_circa_1946-1947_(3x4_cropped).jpg"
+  },
+  {
+    "id": "sunyatsen",
+    "file": "孙中山肖像.jpg",
+    "author": "上海波尔照相馆",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg"
+  },
+  {
+    "id": "goethe",
+    "file": "Goethe_(Stieler_1828).jpg",
+    "author": "Joseph Karl Stieler",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg"
+  },
+  {
+    "id": "renzhengfei",
+    "file": "Ren_Zhengfei_(2016).jpg",
+    "author": "Georges Boulougouris",
+    "license": "CC BY 4.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Ren_Zhengfei_(2016).jpg"
+  },
+  {
+    "id": "tagore",
+    "file": "Rabindranath Tagore in 1909.jpg",
+    "author": "Generalstabens litografiska anstalt",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore_in_1909.jpg"
+  },
+  {
+    "id": "beethoven",
+    "file": "Joseph_Karl_Stieler's_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+    "author": "Joseph Karl Stieler",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+  },
+  {
+    "id": "bezos",
+    "file": "260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg",
+    "author": "SECWAR",
+    "license": "Public domain",
+    "attribution": false,
+    "source": "https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg"
+  },
+  {
+    "id": "dickinson",
+    "file": "Black-white photograph of Emily Dickinson2.png",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Black-white_photograph_of_Emily_Dickinson2.png"
+  },
+  {
+    "id": "anthony",
+    "file": "SB_Anthony_from_RoRaWW.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:SB_Anthony_from_RoRaWW.jpg"
+  },
+  {
+    "id": "yuanlongping",
+    "file": "Yuan_Longping_at_news_conference_(cropped).png",
+    "author": "China News Service",
+    "license": "CC BY 3.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Yuan_Longping_at_news_conference_(cropped).png"
+  },
+  {
+    "id": "btwashington",
+    "file": "Booker_T_Washington_retouched_flattened-crop.jpg",
+    "author": "Harris & Ewing",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Booker_T_Washington_retouched_flattened-crop.jpg"
+  },
+  {
+    "id": "munger",
+    "file": "Charlie_Munger_(cropped).jpg",
+    "author": "Nick",
+    "license": "CC BY 2.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg"
+  },
+  {
+    "id": "jackma",
+    "file": "20th_Anniversary_Schwab_Foundation_Gala_Dinner_(44887783681)_(cropped).jpg",
+    "author": "Foundations World Economic Forum",
+    "license": "CC BY 2.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:20th_Anniversary_Schwab_Foundation_Gala_Dinner_(44887783681)_(cropped).jpg"
+  },
+  {
+    "id": "musk",
+    "file": "Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 4.0",
+    "attribution": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg"
+  }
+]
